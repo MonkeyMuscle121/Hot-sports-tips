@@ -22,7 +22,7 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R /F4 6 0 R >> >> /Contents 8 0 R >>
 endobj
 8 0 obj
-<< /Length 14452 >>
+<< /Length 14472 >>
 stream
 1.000 0.992 0.965 rg 0.00 0.00 595.28 841.89 re f
 0.024 0.078 0.047 rg 0.00 723.89 595.28 118.00 re f
@@ -36,7 +36,7 @@ BT /F1 9.5 Tf 1.000 1.000 1.000 rg 36.00 741.89 Td (Number one rule: DO NOT LOSE
 BT /F4 10 Tf 0.024 0.078 0.047 rg 378.10 801.89 Td (PAPER BETS · NOT REAL MONEY) Tj ET
 0.843 0.149 0.118 rg 495.28 771.89 64.00 18.00 re f
 BT /F4 9.5 Tf 1.000 1.000 1.000 rg 503.63 776.89 Td (18+ ONLY) Tj ET
-BT /F2 8.5 Tf 1.000 1.000 1.000 rg 467.12 741.89 Td (Last updated 10:21 UK) Tj ET
+BT /F2 8.5 Tf 1.000 1.000 1.000 rg 467.12 741.89 Td (Last updated 14:52 UK) Tj ET
 1.000 0.957 0.898 rg 36.00 675.89 523.28 32.00 re f
 0.843 0.149 0.118 rg 36.00 675.89 5.00 32.00 re f
 BT /F2 8.5 Tf 0.718 0.110 0.110 rg 48.00 695.89 Td (18+ only. No guaranteed profit: tips are opinions, past results don't guarantee future results, and you can lose money. All) Tj ET
@@ -53,39 +53,39 @@ BT /F1 6.5 Tf 0.812 0.847 0.827 rg 45.00 587.89 Td (opening today · started £2,0
 0.043 0.239 0.141 rg 168.82 581.89 124.82 54.00 re f
 1.000 0.776 0.161 rg 168.82 632.89 124.82 3.00 re f
 BT /F2 7.5 Tf 1.000 0.776 0.161 rg 177.82 619.89 Td (BALANCE) Tj ET
-BT /F2 17 Tf 1.000 1.000 1.000 rg 177.82 599.89 Td (£1,608.23) Tj ET
+BT /F2 17 Tf 1.000 1.000 1.000 rg 177.82 599.89 Td (£1,618.98) Tj ET
 BT /F1 6.5 Tf 0.812 0.847 0.827 rg 177.82 587.89 Td (after today's stakes) Tj ET
 0.043 0.239 0.141 rg 301.64 581.89 124.82 54.00 re f
 1.000 0.776 0.161 rg 301.64 632.89 124.82 3.00 re f
 BT /F2 7.5 Tf 1.000 0.776 0.161 rg 310.64 619.89 Td (STAKED) Tj ET
-BT /F2 17 Tf 1.000 1.000 1.000 rg 310.64 599.89 Td (£73) Tj ET
+BT /F2 17 Tf 1.000 1.000 1.000 rg 310.64 599.89 Td (£63) Tj ET
 BT /F1 6.5 Tf 0.812 0.847 0.827 rg 310.64 587.89 Td (on open slips) Tj ET
 0.043 0.239 0.141 rg 434.46 581.89 124.82 54.00 re f
 1.000 0.776 0.161 rg 434.46 632.89 124.82 3.00 re f
 BT /F2 7.5 Tf 1.000 0.776 0.161 rg 443.46 619.89 Td (OPEN BETS) Tj ET
-BT /F2 17 Tf 1.000 1.000 1.000 rg 443.46 599.89 Td (17) Tj ET
+BT /F2 17 Tf 1.000 1.000 1.000 rg 443.46 599.89 Td (15) Tj ET
 BT /F1 6.5 Tf 0.812 0.847 0.827 rg 443.46 587.89 Td (slips awaiting play) Tj ET
 0.063 0.125 0.165 rg 36.00 517.89 124.82 54.00 re f
 0.843 0.149 0.118 rg 36.00 568.89 124.82 3.00 re f
 BT /F2 7.5 Tf 1.000 0.776 0.161 rg 45.00 555.89 Td (RESULTS) Tj ET
-BT /F2 15 Tf 1.000 1.000 1.000 rg 45.00 535.89 Td (0W · 0L) Tj ET
-BT /F1 6.5 Tf 0.812 0.847 0.827 rg 45.00 523.89 Td (17 awaiting play) Tj ET
+BT /F2 15 Tf 1.000 1.000 1.000 rg 45.00 535.89 Td (1W · 1L · 50%) Tj ET
+BT /F1 6.5 Tf 0.812 0.847 0.827 rg 45.00 523.89 Td (15 awaiting play) Tj ET
 0.063 0.125 0.165 rg 168.82 517.89 124.82 54.00 re f
 0.843 0.149 0.118 rg 168.82 568.89 124.82 3.00 re f
 BT /F2 7.5 Tf 1.000 0.776 0.161 rg 177.82 555.89 Td (NET P/L) Tj ET
-BT /F2 15 Tf 0.220 0.878 0.482 rg 177.82 535.89 Td (+£0) Tj ET
-BT /F1 6.5 Tf 0.812 0.847 0.827 rg 177.82 523.89 Td (ROI +0.0%) Tj ET
+BT /F2 15 Tf 0.220 0.878 0.482 rg 177.82 535.89 Td (+£0.75) Tj ET
+BT /F1 6.5 Tf 0.812 0.847 0.827 rg 177.82 523.89 Td (ROI +7.5%) Tj ET
 0.063 0.125 0.165 rg 301.64 517.89 124.82 54.00 re f
 0.843 0.149 0.118 rg 301.64 568.89 124.82 3.00 re f
 BT /F2 7.5 Tf 1.000 0.776 0.161 rg 310.64 555.89 Td (STAKED \(SETTLED\)) Tj ET
-BT /F2 15 Tf 1.000 1.000 1.000 rg 310.64 535.89 Td (£0) Tj ET
+BT /F2 15 Tf 1.000 1.000 1.000 rg 310.64 535.89 Td (£10) Tj ET
 BT /F1 6.5 Tf 0.812 0.847 0.827 rg 310.64 523.89 Td (on settled slips) Tj ET
 0.063 0.125 0.165 rg 434.46 517.89 124.82 54.00 re f
 0.843 0.149 0.118 rg 434.46 568.89 124.82 3.00 re f
 BT /F2 7.5 Tf 1.000 0.776 0.161 rg 443.46 555.89 Td (RETURNS) Tj ET
-BT /F2 15 Tf 1.000 1.000 1.000 rg 443.46 535.89 Td (£0) Tj ET
+BT /F2 15 Tf 1.000 1.000 1.000 rg 443.46 535.89 Td (£10.75) Tj ET
 BT /F1 6.5 Tf 0.812 0.847 0.827 rg 443.46 523.89 Td (from settled slips) Tj ET
-BT /F2 7.5 Tf 0.357 0.420 0.451 rg 36.00 505.89 Td (Results, P/L and balance as of 10:21 UK \(confirmed final scores only\).) Tj ET
+BT /F2 7.5 Tf 0.357 0.420 0.451 rg 36.00 505.89 Td (Results, P/L and balance as of 14:52 UK \(confirmed final scores only\).) Tj ET
 0.043 0.239 0.141 rg 36.00 455.89 99.86 40.00 re f
 1.000 0.776 0.161 rg 36.00 493.39 99.86 2.50 re f
 BT /F2 6.5 Tf 1.000 0.776 0.161 rg 57.40 484.89 Td (MON · Mon 7 Dec) Tj ET
@@ -113,9 +113,9 @@ BT /F2 6 Tf 1.000 0.541 0.541 rg 422.67 460.89 Td (ROI -4.6%) Tj ET
 0.043 0.239 0.141 rg 459.42 455.89 99.86 40.00 re f
 1.000 0.776 0.161 rg 459.42 493.39 99.86 2.50 re f
 BT /F2 6.5 Tf 1.000 0.776 0.161 rg 477.76 484.89 Td (TODAY · Fri 11 Dec) Tj ET
-BT /F2 11 Tf 1.000 1.000 1.000 rg 499.46 470.89 Td (+£0) Tj ET
-BT /F1 6 Tf 0.812 0.847 0.827 rg 470.01 460.89 Td (0W-0L · Staked £73 · ) Tj ET
-BT /F2 6 Tf 1.000 1.000 1.000 rg 531.38 460.89 Td (ROI --) Tj ET
+BT /F2 11 Tf 0.220 0.878 0.482 rg 491.36 470.89 Td (+£0.75) Tj ET
+BT /F1 6 Tf 0.812 0.847 0.827 rg 463.03 460.89 Td (1W-1L · Staked £73 · ) Tj ET
+BT /F2 6 Tf 0.220 0.878 0.482 rg 524.39 460.89 Td (ROI +7.5%) Tj ET
 BT /F2 8 Tf 0.843 0.149 0.118 rg 36.00 443.89 Td (Live \(real-money\) pots: LOCKED. They only unlock when you say so, never automatically.) Tj ET
 0.843 0.149 0.118 rg 36.00 409.89 523.28 20.00 re f
 1.000 0.776 0.161 rg 36.00 409.89 5.00 20.00 re f
@@ -246,14 +246,14 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R /F4 6 0 R >> >> /Contents 10 0 R >>
 endobj
 10 0 obj
-<< /Length 12184 >>
+<< /Length 12287 >>
 stream
 1.000 0.992 0.965 rg 0.00 0.00 595.28 841.89 re f
 0.024 0.078 0.047 rg 0.00 811.89 595.28 30.00 re f
 0.843 0.149 0.118 rg 0.00 808.89 595.28 3.00 re f
 BT /F4 13 Tf 1.000 1.000 1.000 rg 36.00 820.89 Td (RED HOT) Tj ET
 BT /F4 13 Tf 1.000 0.776 0.161 rg 101.84 820.89 Td (TIPS) Tj ET
-BT /F2 9 Tf 1.000 1.000 1.000 rg 375.80 821.89 Td (FRI 11 DEC 2026 · Last updated 10:21 UK) Tj ET
+BT /F2 9 Tf 1.000 1.000 1.000 rg 375.80 821.89 Td (FRI 11 DEC 2026 · Last updated 14:52 UK) Tj ET
 0.965 0.945 0.894 rg 36.00 695.89 523.28 94.00 re f
 0.761 0.094 0.478 rg 36.00 695.89 4.00 94.00 re f
 BT /F4 10 Tf 0.063 0.125 0.165 rg 48.00 775.89 Td (FOLD 2 · COVERED 4-FOLD) Tj ET
@@ -282,7 +282,7 @@ BT /F1 8 Tf 0.357 0.420 0.451 rg 52.00 575.89 Td (• Under 9.5 corners · Elche v 
 0.949 0.663 0.000 rg 36.00 463.89 4.00 94.00 re f
 BT /F4 10 Tf 0.063 0.125 0.165 rg 48.00 543.89 Td (£1 6-FOLD 2) Tj ET
 BT /F2 8 Tf 0.063 0.125 0.165 rg 345.28 543.89 Td (87.46 odds · £1 stake · returns £87.46 · 2.0% chance) Tj ET
-BT /F1 8 Tf 0.357 0.420 0.451 rg 52.00 530.89 Td (• Kahrabaa Ismailia to win · Ismaily SC v Kahrabaa Ismailia \(Egyptian Second Division\) · 11/10 · 12:30 UK) Tj ET
+BT /F1 8 Tf 0.357 0.420 0.451 rg 52.00 530.89 Td (• Kahrabaa Ismailia to win · Ismaily SC v Kahrabaa Ismailia \(Egyptian Second Division\) · 11/10 · 12:30 UK [W]) Tj ET
 BT /F1 8 Tf 0.357 0.420 0.451 rg 52.00 519.89 Td (• Ethnikos Achnas Over 1.5 team goals · Doxa Katokopias v Ethnikos Achnas \(Cypriot Second Division\) · 6/5 · 17:00 UK) Tj ET
 BT /F1 8 Tf 0.357 0.420 0.451 rg 52.00 508.89 Td (• Hamburger SV to win · Hamburger SV v FC Schalke 04 \(Bundesliga\) · 6/5 · 19:30 UK) Tj ET
 BT /F1 8 Tf 0.357 0.420 0.451 rg 52.00 497.89 Td (• Amedspor to win · Corum FK v Amedspor \(Turkish Super Lig\) · 7/4 · 17:00 UK) Tj ET
@@ -332,7 +332,8 @@ BT /F1 7.5 Tf 0.357 0.420 0.451 rg 456.00 290.89 Td (3.00) Tj ET
 BT /F2 9 Tf 0.769 0.110 0.078 rg 498.00 293.89 Td (39%) Tj ET
 BT /F2 6 Tf 0.769 0.110 0.078 rg 498.00 286.39 Td (LOW) Tj ET
 BT /F2 9.5 Tf 0.063 0.125 0.165 rg 544.08 300.89 Td (£5) Tj ET
-BT /F1 6.8 Tf 0.357 0.420 0.451 rg 537.89 290.89 Td (T6 £5) Tj ET
+0.843 0.149 0.118 rg 521.28 287.89 34.00 9.50 re f
+BT /F2 6.5 Tf 1.000 1.000 1.000 rg 529.28 290.09 Td (LOST) Tj ET
 0.925 0.902 0.839 RG 0.6 w 36.00 284.39 m 559.28 284.39 l S
 0.843 0.149 0.118 rg 36.00 254.89 523.28 20.00 re f
 1.000 0.776 0.161 rg 36.00 254.89 5.00 20.00 re f
@@ -369,7 +370,8 @@ BT /F1 7.5 Tf 0.357 0.420 0.451 rg 456.00 191.89 Td (2.15) Tj ET
 BT /F2 9 Tf 0.753 0.337 0.047 rg 498.00 194.89 Td (50%) Tj ET
 BT /F2 6 Tf 0.753 0.337 0.047 rg 498.00 187.39 Td (FAIR) Tj ET
 BT /F2 9.5 Tf 0.063 0.125 0.165 rg 544.08 201.89 Td (£5) Tj ET
-BT /F1 6.8 Tf 0.357 0.420 0.451 rg 537.89 191.89 Td (T6 £5) Tj ET
+0.055 0.478 0.243 rg 521.28 188.89 34.00 9.50 re f
+BT /F2 6.5 Tf 1.000 1.000 1.000 rg 529.86 191.09 Td (WON) Tj ET
 0.925 0.902 0.839 RG 0.6 w 36.00 185.39 m 559.28 185.39 l S
 0.184 0.435 0.929 rg 36.00 159.89 8.00 14.00 re f
 BT /F4 10.5 Tf 0.063 0.125 0.165 rg 50.00 162.89 Td (FOOTBALL · IRAQI STARS LEAGUE) Tj ET
@@ -413,14 +415,14 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R /F4 6 0 R >> >> /Contents 12 0 R >>
 endobj
 12 0 obj
-<< /Length 22505 >>
+<< /Length 22554 >>
 stream
 1.000 0.992 0.965 rg 0.00 0.00 595.28 841.89 re f
 0.024 0.078 0.047 rg 0.00 811.89 595.28 30.00 re f
 0.843 0.149 0.118 rg 0.00 808.89 595.28 3.00 re f
 BT /F4 13 Tf 1.000 1.000 1.000 rg 36.00 820.89 Td (RED HOT) Tj ET
 BT /F4 13 Tf 1.000 0.776 0.161 rg 101.84 820.89 Td (TIPS) Tj ET
-BT /F2 9 Tf 1.000 1.000 1.000 rg 375.80 821.89 Td (FRI 11 DEC 2026 · Last updated 10:21 UK) Tj ET
+BT /F2 9 Tf 1.000 1.000 1.000 rg 375.80 821.89 Td (FRI 11 DEC 2026 · Last updated 14:52 UK) Tj ET
 0.184 0.435 0.929 rg 36.00 775.89 8.00 14.00 re f
 BT /F4 10.5 Tf 0.063 0.125 0.165 rg 50.00 778.89 Td (FOOTBALL · SAUDI PRO LEAGUE) Tj ET
 BT /F1 8 Tf 0.357 0.420 0.451 rg 540.16 778.89 Td (2 tips) Tj ET
@@ -772,7 +774,8 @@ BT /F1 7.5 Tf 0.357 0.420 0.451 rg 456.00 92.89 Td (3.00) Tj ET
 BT /F2 9 Tf 0.769 0.110 0.078 rg 498.00 95.89 Td (39%) Tj ET
 BT /F2 6 Tf 0.769 0.110 0.078 rg 498.00 88.39 Td (LOW) Tj ET
 BT /F2 9.5 Tf 0.063 0.125 0.165 rg 544.08 102.89 Td (£5) Tj ET
-BT /F1 6.8 Tf 0.357 0.420 0.451 rg 537.89 92.89 Td (T6 £5) Tj ET
+0.843 0.149 0.118 rg 521.28 89.89 34.00 9.50 re f
+BT /F2 6.5 Tf 1.000 1.000 1.000 rg 529.28 92.09 Td (LOST) Tj ET
 0.925 0.902 0.839 RG 0.6 w 36.00 86.39 m 559.28 86.39 l S
 0.851 0.824 0.753 RG 0.6 w 36.00 30.00 m 559.28 30.00 l S
 BT /F2 7.5 Tf 0.357 0.420 0.451 rg 36.00 18.00 Td (RED HOT TIPS · PAPER BETS ONLY · NOT REAL MONEY · 18+ ONLY · NO GUARANTEED PROFIT) Tj ET
@@ -783,18 +786,18 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R /F4 6 0 R >> >> /Contents 14 0 R >>
 endobj
 14 0 obj
-<< /Length 13031 >>
+<< /Length 13024 >>
 stream
 1.000 0.992 0.965 rg 0.00 0.00 595.28 841.89 re f
 0.024 0.078 0.047 rg 0.00 811.89 595.28 30.00 re f
 0.843 0.149 0.118 rg 0.00 808.89 595.28 3.00 re f
 BT /F4 13 Tf 1.000 1.000 1.000 rg 36.00 820.89 Td (RED HOT) Tj ET
 BT /F4 13 Tf 1.000 0.776 0.161 rg 101.84 820.89 Td (TIPS) Tj ET
-BT /F2 9 Tf 1.000 1.000 1.000 rg 375.80 821.89 Td (FRI 11 DEC 2026 · Last updated 10:21 UK) Tj ET
+BT /F2 9 Tf 1.000 1.000 1.000 rg 375.80 821.89 Td (FRI 11 DEC 2026 · Last updated 14:52 UK) Tj ET
 0.843 0.149 0.118 rg 36.00 769.89 523.28 20.00 re f
 1.000 0.776 0.161 rg 36.00 769.89 5.00 20.00 re f
 BT /F4 11.5 Tf 1.000 1.000 1.000 rg 48.00 775.89 Td (ALL POT 1 SLIPS) Tj ET
-BT /F1 8 Tf 1.000 1.000 1.000 rg 424.54 776.39 Td (17 slips · 17 open · as of 10:21 UK) Tj ET
+BT /F1 8 Tf 1.000 1.000 1.000 rg 424.54 776.39 Td (17 slips · 15 open · as of 14:52 UK) Tj ET
 BT /F2 6.8 Tf 0.357 0.420 0.451 rg 40.00 753.89 Td (SLIP) Tj ET
 BT /F2 6.8 Tf 0.357 0.420 0.451 rg 76.00 753.89 Td (SELECTION / LEGS) Tj ET
 BT /F2 6.8 Tf 0.357 0.420 0.451 rg 386.00 753.89 Td (ODDS) Tj ET
@@ -817,7 +820,7 @@ BT /F2 8.5 Tf 0.063 0.125 0.165 rg 552.28 736.89 Td (-) Tj ET
 BT /F2 6.2 Tf 0.024 0.078 0.047 rg 80.00 711.59 Td (ADDED 10:19AM UK) Tj ET
 BT /F2 8.5 Tf 0.063 0.125 0.165 rg 40.00 710.89 Td (#601) Tj ET
 BT /F2 8.5 Tf 0.063 0.125 0.165 rg 150.09 710.89 Td (Double 2: Hamburger SV v FC Schalke 04 - Hamburger…) Tj ET
-BT /F1 7 Tf 0.357 0.420 0.451 rg 76.00 700.89 Td (Hamburger SV to win + Kahrabaa Ismailia to win) Tj ET
+BT /F1 7 Tf 0.357 0.420 0.451 rg 76.00 700.89 Td (Hamburger SV to win + Kahrabaa Ismailia to win [W]) Tj ET
 BT /F1 8.5 Tf 0.063 0.125 0.165 rg 386.00 710.89 Td (4.73) Tj ET
 BT /F1 8.5 Tf 0.063 0.125 0.165 rg 432.00 710.89 Td (£5) Tj ET
 0.690 0.478 0.000 rg 472.00 708.89 40.00 10.00 re f
@@ -835,124 +838,124 @@ BT /F1 8.5 Tf 0.063 0.125 0.165 rg 432.00 684.89 Td (£5) Tj ET
 BT /F2 4.8 Tf 1.000 1.000 1.000 rg 472.21 685.39 Td (AWAITING PLAY) Tj ET
 BT /F2 8.5 Tf 0.063 0.125 0.165 rg 552.28 684.89 Td (-) Tj ET
 0.925 0.902 0.839 RG 0.6 w 36.00 671.39 m 559.28 671.39 l S
-1.000 0.776 0.161 rg 76.00 657.39 70.09 9.50 re f
-BT /F2 6.2 Tf 0.024 0.078 0.047 rg 80.00 659.59 Td (ADDED 10:20AM UK) Tj ET
-BT /F2 8.5 Tf 0.063 0.125 0.165 rg 40.00 658.89 Td (#603) Tj ET
-BT /F2 8.5 Tf 0.063 0.125 0.165 rg 150.09 658.89 Td (Single: Perth Glory to win) Tj ET
-BT /F1 8.5 Tf 0.063 0.125 0.165 rg 386.00 658.89 Td (3.00) Tj ET
+BT /F2 8.5 Tf 0.063 0.125 0.165 rg 40.00 658.89 Td (#599) Tj ET
+BT /F2 8.5 Tf 0.063 0.125 0.165 rg 76.00 658.89 Td (Single: Al Ittihad to win) Tj ET
+BT /F1 8.5 Tf 0.063 0.125 0.165 rg 386.00 658.89 Td (2.90) Tj ET
 BT /F1 8.5 Tf 0.063 0.125 0.165 rg 432.00 658.89 Td (£5) Tj ET
 0.690 0.478 0.000 rg 472.00 656.89 40.00 10.00 re f
 BT /F2 4.8 Tf 1.000 1.000 1.000 rg 472.21 659.39 Td (AWAITING PLAY) Tj ET
 BT /F2 8.5 Tf 0.063 0.125 0.165 rg 552.28 658.89 Td (-) Tj ET
 0.925 0.902 0.839 RG 0.6 w 36.00 654.39 m 559.28 654.39 l S
-BT /F2 8.5 Tf 0.063 0.125 0.165 rg 40.00 641.89 Td (#599) Tj ET
-BT /F2 8.5 Tf 0.063 0.125 0.165 rg 76.00 641.89 Td (Single: Al Ittihad to win) Tj ET
-BT /F1 8.5 Tf 0.063 0.125 0.165 rg 386.00 641.89 Td (2.90) Tj ET
+BT /F2 8.5 Tf 0.063 0.125 0.165 rg 40.00 641.89 Td (#598) Tj ET
+BT /F2 8.5 Tf 0.063 0.125 0.165 rg 76.00 641.89 Td (Single: Amedspor to win) Tj ET
+BT /F1 8.5 Tf 0.063 0.125 0.165 rg 386.00 641.89 Td (2.70) Tj ET
 BT /F1 8.5 Tf 0.063 0.125 0.165 rg 432.00 641.89 Td (£5) Tj ET
 0.690 0.478 0.000 rg 472.00 639.89 40.00 10.00 re f
 BT /F2 4.8 Tf 1.000 1.000 1.000 rg 472.21 642.39 Td (AWAITING PLAY) Tj ET
 BT /F2 8.5 Tf 0.063 0.125 0.165 rg 552.28 641.89 Td (-) Tj ET
 0.925 0.902 0.839 RG 0.6 w 36.00 637.39 m 559.28 637.39 l S
-BT /F2 8.5 Tf 0.063 0.125 0.165 rg 40.00 624.89 Td (#598) Tj ET
-BT /F2 8.5 Tf 0.063 0.125 0.165 rg 76.00 624.89 Td (Single: Amedspor to win) Tj ET
-BT /F1 8.5 Tf 0.063 0.125 0.165 rg 386.00 624.89 Td (2.70) Tj ET
+BT /F2 8.5 Tf 0.063 0.125 0.165 rg 40.00 624.89 Td (#596) Tj ET
+BT /F2 8.5 Tf 0.063 0.125 0.165 rg 76.00 624.89 Td (Single: Ethnikos Achnas Over 1.5 team goals) Tj ET
+BT /F1 8.5 Tf 0.063 0.125 0.165 rg 386.00 624.89 Td (2.18) Tj ET
 BT /F1 8.5 Tf 0.063 0.125 0.165 rg 432.00 624.89 Td (£5) Tj ET
 0.690 0.478 0.000 rg 472.00 622.89 40.00 10.00 re f
 BT /F2 4.8 Tf 1.000 1.000 1.000 rg 472.21 625.39 Td (AWAITING PLAY) Tj ET
 BT /F2 8.5 Tf 0.063 0.125 0.165 rg 552.28 624.89 Td (-) Tj ET
 0.925 0.902 0.839 RG 0.6 w 36.00 620.39 m 559.28 620.39 l S
-BT /F2 8.5 Tf 0.063 0.125 0.165 rg 40.00 607.89 Td (#597) Tj ET
-BT /F2 8.5 Tf 0.063 0.125 0.165 rg 76.00 607.89 Td (Single: Kahrabaa Ismailia to win) Tj ET
-BT /F1 8.5 Tf 0.063 0.125 0.165 rg 386.00 607.89 Td (2.15) Tj ET
+BT /F2 8.5 Tf 0.063 0.125 0.165 rg 40.00 607.89 Td (#595) Tj ET
+BT /F2 8.5 Tf 0.063 0.125 0.165 rg 76.00 607.89 Td (Single: Duhok FC to win) Tj ET
+BT /F1 8.5 Tf 0.063 0.125 0.165 rg 386.00 607.89 Td (1.87) Tj ET
 BT /F1 8.5 Tf 0.063 0.125 0.165 rg 432.00 607.89 Td (£5) Tj ET
 0.690 0.478 0.000 rg 472.00 605.89 40.00 10.00 re f
 BT /F2 4.8 Tf 1.000 1.000 1.000 rg 472.21 608.39 Td (AWAITING PLAY) Tj ET
 BT /F2 8.5 Tf 0.063 0.125 0.165 rg 552.28 607.89 Td (-) Tj ET
 0.925 0.902 0.839 RG 0.6 w 36.00 603.39 m 559.28 603.39 l S
-BT /F2 8.5 Tf 0.063 0.125 0.165 rg 40.00 590.89 Td (#596) Tj ET
-BT /F2 8.5 Tf 0.063 0.125 0.165 rg 76.00 590.89 Td (Single: Ethnikos Achnas Over 1.5 team goals) Tj ET
-BT /F1 8.5 Tf 0.063 0.125 0.165 rg 386.00 590.89 Td (2.18) Tj ET
+BT /F2 8.5 Tf 0.063 0.125 0.165 rg 40.00 590.89 Td (#594) Tj ET
+BT /F2 8.5 Tf 0.063 0.125 0.165 rg 76.00 590.89 Td (Single: Machida Zelvia to win) Tj ET
+BT /F1 8.5 Tf 0.063 0.125 0.165 rg 386.00 590.89 Td (1.96) Tj ET
 BT /F1 8.5 Tf 0.063 0.125 0.165 rg 432.00 590.89 Td (£5) Tj ET
 0.690 0.478 0.000 rg 472.00 588.89 40.00 10.00 re f
 BT /F2 4.8 Tf 1.000 1.000 1.000 rg 472.21 591.39 Td (AWAITING PLAY) Tj ET
 BT /F2 8.5 Tf 0.063 0.125 0.165 rg 552.28 590.89 Td (-) Tj ET
 0.925 0.902 0.839 RG 0.6 w 36.00 586.39 m 559.28 586.39 l S
-BT /F2 8.5 Tf 0.063 0.125 0.165 rg 40.00 573.89 Td (#595) Tj ET
-BT /F2 8.5 Tf 0.063 0.125 0.165 rg 76.00 573.89 Td (Single: Duhok FC to win) Tj ET
-BT /F1 8.5 Tf 0.063 0.125 0.165 rg 386.00 573.89 Td (1.87) Tj ET
+BT /F2 8.5 Tf 0.063 0.125 0.165 rg 40.00 573.89 Td (#593) Tj ET
+BT /F2 8.5 Tf 0.063 0.125 0.165 rg 76.00 573.89 Td (Single: Al-Kholood Over 0.5 team goals) Tj ET
+BT /F1 8.5 Tf 0.063 0.125 0.165 rg 386.00 573.89 Td (1.75) Tj ET
 BT /F1 8.5 Tf 0.063 0.125 0.165 rg 432.00 573.89 Td (£5) Tj ET
 0.690 0.478 0.000 rg 472.00 571.89 40.00 10.00 re f
 BT /F2 4.8 Tf 1.000 1.000 1.000 rg 472.21 574.39 Td (AWAITING PLAY) Tj ET
 BT /F2 8.5 Tf 0.063 0.125 0.165 rg 552.28 573.89 Td (-) Tj ET
 0.925 0.902 0.839 RG 0.6 w 36.00 569.39 m 559.28 569.39 l S
-BT /F2 8.5 Tf 0.063 0.125 0.165 rg 40.00 556.89 Td (#594) Tj ET
-BT /F2 8.5 Tf 0.063 0.125 0.165 rg 76.00 556.89 Td (Single: Machida Zelvia to win) Tj ET
-BT /F1 8.5 Tf 0.063 0.125 0.165 rg 386.00 556.89 Td (1.96) Tj ET
+BT /F2 8.5 Tf 0.063 0.125 0.165 rg 40.00 556.89 Td (#592) Tj ET
+BT /F2 8.5 Tf 0.063 0.125 0.165 rg 76.00 556.89 Td (Single: Under 11.5 corners) Tj ET
+BT /F1 8.5 Tf 0.063 0.125 0.165 rg 386.00 556.89 Td (1.60) Tj ET
 BT /F1 8.5 Tf 0.063 0.125 0.165 rg 432.00 556.89 Td (£5) Tj ET
 0.690 0.478 0.000 rg 472.00 554.89 40.00 10.00 re f
 BT /F2 4.8 Tf 1.000 1.000 1.000 rg 472.21 557.39 Td (AWAITING PLAY) Tj ET
 BT /F2 8.5 Tf 0.063 0.125 0.165 rg 552.28 556.89 Td (-) Tj ET
 0.925 0.902 0.839 RG 0.6 w 36.00 552.39 m 559.28 552.39 l S
-BT /F2 8.5 Tf 0.063 0.125 0.165 rg 40.00 539.89 Td (#593) Tj ET
-BT /F2 8.5 Tf 0.063 0.125 0.165 rg 76.00 539.89 Td (Single: Al-Kholood Over 0.5 team goals) Tj ET
-BT /F1 8.5 Tf 0.063 0.125 0.165 rg 386.00 539.89 Td (1.75) Tj ET
-BT /F1 8.5 Tf 0.063 0.125 0.165 rg 432.00 539.89 Td (£5) Tj ET
+BT /F2 8.5 Tf 0.063 0.125 0.165 rg 40.00 539.89 Td (#591) Tj ET
+BT /F2 8.5 Tf 0.063 0.125 0.165 rg 76.00 539.89 Td (£1 6-fold 3) Tj ET
+BT /F1 7 Tf 0.357 0.420 0.451 rg 76.00 529.89 Td (Al-Kholood Over 0.5 team goals + Under 11.5 corners + Machida Zelvia to win + Al Ittihad to win…) Tj ET
+BT /F1 8.5 Tf 0.063 0.125 0.165 rg 386.00 539.89 Td (53.22) Tj ET
+BT /F1 8.5 Tf 0.063 0.125 0.165 rg 432.00 539.89 Td (£1) Tj ET
 0.690 0.478 0.000 rg 472.00 537.89 40.00 10.00 re f
 BT /F2 4.8 Tf 1.000 1.000 1.000 rg 472.21 540.39 Td (AWAITING PLAY) Tj ET
 BT /F2 8.5 Tf 0.063 0.125 0.165 rg 552.28 539.89 Td (-) Tj ET
-0.925 0.902 0.839 RG 0.6 w 36.00 535.39 m 559.28 535.39 l S
-BT /F2 8.5 Tf 0.063 0.125 0.165 rg 40.00 522.89 Td (#592) Tj ET
-BT /F2 8.5 Tf 0.063 0.125 0.165 rg 76.00 522.89 Td (Single: Under 11.5 corners) Tj ET
-BT /F1 8.5 Tf 0.063 0.125 0.165 rg 386.00 522.89 Td (1.60) Tj ET
-BT /F1 8.5 Tf 0.063 0.125 0.165 rg 432.00 522.89 Td (£5) Tj ET
-0.690 0.478 0.000 rg 472.00 520.89 40.00 10.00 re f
-BT /F2 4.8 Tf 1.000 1.000 1.000 rg 472.21 523.39 Td (AWAITING PLAY) Tj ET
-BT /F2 8.5 Tf 0.063 0.125 0.165 rg 552.28 522.89 Td (-) Tj ET
-0.925 0.902 0.839 RG 0.6 w 36.00 518.39 m 559.28 518.39 l S
-BT /F2 8.5 Tf 0.063 0.125 0.165 rg 40.00 505.89 Td (#591) Tj ET
-BT /F2 8.5 Tf 0.063 0.125 0.165 rg 76.00 505.89 Td (£1 6-fold 3) Tj ET
-BT /F1 7 Tf 0.357 0.420 0.451 rg 76.00 495.89 Td (Al-Kholood Over 0.5 team goals + Under 11.5 corners + Machida Zelvia to win + Al Ittihad to win…) Tj ET
-BT /F1 8.5 Tf 0.063 0.125 0.165 rg 386.00 505.89 Td (53.22) Tj ET
-BT /F1 8.5 Tf 0.063 0.125 0.165 rg 432.00 505.89 Td (£1) Tj ET
-0.690 0.478 0.000 rg 472.00 503.89 40.00 10.00 re f
-BT /F2 4.8 Tf 1.000 1.000 1.000 rg 472.21 506.39 Td (AWAITING PLAY) Tj ET
-BT /F2 8.5 Tf 0.063 0.125 0.165 rg 552.28 505.89 Td (-) Tj ET
-0.925 0.902 0.839 RG 0.6 w 36.00 492.39 m 559.28 492.39 l S
-BT /F2 8.5 Tf 0.063 0.125 0.165 rg 40.00 479.89 Td (#590) Tj ET
-BT /F2 8.5 Tf 0.063 0.125 0.165 rg 76.00 479.89 Td (£1 6-fold 2) Tj ET
-BT /F1 7 Tf 0.357 0.420 0.451 rg 76.00 469.89 Td (Kahrabaa Ismailia to win + Ethnikos Achnas Over 1.5 team goals + Hamburger SV to win + Am…) Tj ET
-BT /F1 8.5 Tf 0.063 0.125 0.165 rg 386.00 479.89 Td (87.46) Tj ET
-BT /F1 8.5 Tf 0.063 0.125 0.165 rg 432.00 479.89 Td (£1) Tj ET
-0.690 0.478 0.000 rg 472.00 477.89 40.00 10.00 re f
-BT /F2 4.8 Tf 1.000 1.000 1.000 rg 472.21 480.39 Td (AWAITING PLAY) Tj ET
-BT /F2 8.5 Tf 0.063 0.125 0.165 rg 552.28 479.89 Td (-) Tj ET
-0.925 0.902 0.839 RG 0.6 w 36.00 466.39 m 559.28 466.39 l S
-BT /F2 8.5 Tf 0.063 0.125 0.165 rg 40.00 453.89 Td (#589) Tj ET
-BT /F2 8.5 Tf 0.063 0.125 0.165 rg 76.00 453.89 Td (£1 6-fold 1) Tj ET
-BT /F1 7 Tf 0.357 0.420 0.451 rg 76.00 443.89 Td (Duhok FC to win + Al-Kholood Over 0.5 team goals + Under 11.5 corners + Machida Zelvia to w…) Tj ET
-BT /F1 8.5 Tf 0.063 0.125 0.165 rg 386.00 453.89 Td (25.43) Tj ET
-BT /F1 8.5 Tf 0.063 0.125 0.165 rg 432.00 453.89 Td (£1) Tj ET
-0.690 0.478 0.000 rg 472.00 451.89 40.00 10.00 re f
-BT /F2 4.8 Tf 1.000 1.000 1.000 rg 472.21 454.39 Td (AWAITING PLAY) Tj ET
-BT /F2 8.5 Tf 0.063 0.125 0.165 rg 552.28 453.89 Td (-) Tj ET
-0.925 0.902 0.839 RG 0.6 w 36.00 440.39 m 559.28 440.39 l S
-BT /F2 8.5 Tf 0.063 0.125 0.165 rg 40.00 427.89 Td (#588) Tj ET
-BT /F2 8.5 Tf 0.063 0.125 0.165 rg 76.00 427.89 Td (Fold 2 · Covered 4-fold · 5 lines × £1.00 = £5.00) Tj ET
-BT /F1 7 Tf 0.357 0.420 0.451 rg 76.00 417.89 Td (Ethnikos Achnas Over 1.5 team goals + Under 4.5 cards + Under 9.5 corners + Hamburger SV t…) Tj ET
-BT /F1 8.5 Tf 0.063 0.125 0.165 rg 386.00 427.89 Td (7.57) Tj ET
-BT /F1 8.5 Tf 0.063 0.125 0.165 rg 432.00 427.89 Td (£5) Tj ET
-0.690 0.478 0.000 rg 472.00 425.89 40.00 10.00 re f
-BT /F2 4.8 Tf 1.000 1.000 1.000 rg 472.21 428.39 Td (AWAITING PLAY) Tj ET
-BT /F2 8.5 Tf 0.063 0.125 0.165 rg 552.28 427.89 Td (-) Tj ET
-0.925 0.902 0.839 RG 0.6 w 36.00 414.39 m 559.28 414.39 l S
-BT /F2 8.5 Tf 0.063 0.125 0.165 rg 40.00 401.89 Td (#587) Tj ET
-BT /F2 8.5 Tf 0.063 0.125 0.165 rg 76.00 401.89 Td (Fold 1 · Covered 4-fold · 5 lines × £1.00 = £5.00) Tj ET
-BT /F1 7 Tf 0.357 0.420 0.451 rg 76.00 391.89 Td (Under 11.5 corners + Al-Kholood Over 0.5 team goals + Machida Zelvia to win + Duhok FC to w…) Tj ET
-BT /F1 8.5 Tf 0.063 0.125 0.165 rg 386.00 401.89 Td (6.65) Tj ET
-BT /F1 8.5 Tf 0.063 0.125 0.165 rg 432.00 401.89 Td (£5) Tj ET
-0.690 0.478 0.000 rg 472.00 399.89 40.00 10.00 re f
-BT /F2 4.8 Tf 1.000 1.000 1.000 rg 472.21 402.39 Td (AWAITING PLAY) Tj ET
-BT /F2 8.5 Tf 0.063 0.125 0.165 rg 552.28 401.89 Td (-) Tj ET
+0.925 0.902 0.839 RG 0.6 w 36.00 526.39 m 559.28 526.39 l S
+BT /F2 8.5 Tf 0.063 0.125 0.165 rg 40.00 513.89 Td (#590) Tj ET
+BT /F2 8.5 Tf 0.063 0.125 0.165 rg 76.00 513.89 Td (£1 6-fold 2) Tj ET
+BT /F1 7 Tf 0.357 0.420 0.451 rg 76.00 503.89 Td (Kahrabaa Ismailia to win [W] + Ethnikos Achnas Over 1.5 team goals + Hamburger SV to win + …) Tj ET
+BT /F1 8.5 Tf 0.063 0.125 0.165 rg 386.00 513.89 Td (87.46) Tj ET
+BT /F1 8.5 Tf 0.063 0.125 0.165 rg 432.00 513.89 Td (£1) Tj ET
+0.690 0.478 0.000 rg 472.00 511.89 40.00 10.00 re f
+BT /F2 4.8 Tf 1.000 1.000 1.000 rg 472.21 514.39 Td (AWAITING PLAY) Tj ET
+BT /F2 8.5 Tf 0.063 0.125 0.165 rg 552.28 513.89 Td (-) Tj ET
+0.925 0.902 0.839 RG 0.6 w 36.00 500.39 m 559.28 500.39 l S
+BT /F2 8.5 Tf 0.063 0.125 0.165 rg 40.00 487.89 Td (#589) Tj ET
+BT /F2 8.5 Tf 0.063 0.125 0.165 rg 76.00 487.89 Td (£1 6-fold 1) Tj ET
+BT /F1 7 Tf 0.357 0.420 0.451 rg 76.00 477.89 Td (Duhok FC to win + Al-Kholood Over 0.5 team goals + Under 11.5 corners + Machida Zelvia to w…) Tj ET
+BT /F1 8.5 Tf 0.063 0.125 0.165 rg 386.00 487.89 Td (25.43) Tj ET
+BT /F1 8.5 Tf 0.063 0.125 0.165 rg 432.00 487.89 Td (£1) Tj ET
+0.690 0.478 0.000 rg 472.00 485.89 40.00 10.00 re f
+BT /F2 4.8 Tf 1.000 1.000 1.000 rg 472.21 488.39 Td (AWAITING PLAY) Tj ET
+BT /F2 8.5 Tf 0.063 0.125 0.165 rg 552.28 487.89 Td (-) Tj ET
+0.925 0.902 0.839 RG 0.6 w 36.00 474.39 m 559.28 474.39 l S
+BT /F2 8.5 Tf 0.063 0.125 0.165 rg 40.00 461.89 Td (#588) Tj ET
+BT /F2 8.5 Tf 0.063 0.125 0.165 rg 76.00 461.89 Td (Fold 2 · Covered 4-fold · 5 lines × £1.00 = £5.00) Tj ET
+BT /F1 7 Tf 0.357 0.420 0.451 rg 76.00 451.89 Td (Ethnikos Achnas Over 1.5 team goals + Under 4.5 cards + Under 9.5 corners + Hamburger SV t…) Tj ET
+BT /F1 8.5 Tf 0.063 0.125 0.165 rg 386.00 461.89 Td (7.57) Tj ET
+BT /F1 8.5 Tf 0.063 0.125 0.165 rg 432.00 461.89 Td (£5) Tj ET
+0.690 0.478 0.000 rg 472.00 459.89 40.00 10.00 re f
+BT /F2 4.8 Tf 1.000 1.000 1.000 rg 472.21 462.39 Td (AWAITING PLAY) Tj ET
+BT /F2 8.5 Tf 0.063 0.125 0.165 rg 552.28 461.89 Td (-) Tj ET
+0.925 0.902 0.839 RG 0.6 w 36.00 448.39 m 559.28 448.39 l S
+BT /F2 8.5 Tf 0.063 0.125 0.165 rg 40.00 435.89 Td (#587) Tj ET
+BT /F2 8.5 Tf 0.063 0.125 0.165 rg 76.00 435.89 Td (Fold 1 · Covered 4-fold · 5 lines × £1.00 = £5.00) Tj ET
+BT /F1 7 Tf 0.357 0.420 0.451 rg 76.00 425.89 Td (Under 11.5 corners + Al-Kholood Over 0.5 team goals + Machida Zelvia to win + Duhok FC to w…) Tj ET
+BT /F1 8.5 Tf 0.063 0.125 0.165 rg 386.00 435.89 Td (6.65) Tj ET
+BT /F1 8.5 Tf 0.063 0.125 0.165 rg 432.00 435.89 Td (£5) Tj ET
+0.690 0.478 0.000 rg 472.00 433.89 40.00 10.00 re f
+BT /F2 4.8 Tf 1.000 1.000 1.000 rg 472.21 436.39 Td (AWAITING PLAY) Tj ET
+BT /F2 8.5 Tf 0.063 0.125 0.165 rg 552.28 435.89 Td (-) Tj ET
+0.925 0.902 0.839 RG 0.6 w 36.00 422.39 m 559.28 422.39 l S
+1.000 0.776 0.161 rg 76.00 408.39 70.09 9.50 re f
+BT /F2 6.2 Tf 0.024 0.078 0.047 rg 80.00 410.59 Td (ADDED 10:20AM UK) Tj ET
+BT /F2 8.5 Tf 0.063 0.125 0.165 rg 40.00 409.89 Td (#603) Tj ET
+BT /F2 8.5 Tf 0.063 0.125 0.165 rg 150.09 409.89 Td (Single: Perth Glory to win) Tj ET
+BT /F1 8.5 Tf 0.063 0.125 0.165 rg 386.00 409.89 Td (3.00) Tj ET
+BT /F1 8.5 Tf 0.063 0.125 0.165 rg 432.00 409.89 Td (£5) Tj ET
+0.843 0.149 0.118 rg 472.00 407.89 40.00 10.00 re f
+BT /F2 6.5 Tf 1.000 1.000 1.000 rg 483.00 410.39 Td (LOST) Tj ET
+BT /F2 8.5 Tf 0.843 0.149 0.118 rg 545.26 409.89 Td (£0) Tj ET
+0.925 0.902 0.839 RG 0.6 w 36.00 405.39 m 559.28 405.39 l S
+BT /F2 8.5 Tf 0.063 0.125 0.165 rg 40.00 392.89 Td (#597) Tj ET
+BT /F2 8.5 Tf 0.063 0.125 0.165 rg 76.00 392.89 Td (Single: Kahrabaa Ismailia to win) Tj ET
+BT /F1 8.5 Tf 0.063 0.125 0.165 rg 386.00 392.89 Td (2.15) Tj ET
+BT /F1 8.5 Tf 0.063 0.125 0.165 rg 432.00 392.89 Td (£5) Tj ET
+0.055 0.478 0.243 rg 472.00 390.89 40.00 10.00 re f
+BT /F2 6.5 Tf 1.000 1.000 1.000 rg 483.58 393.39 Td (WON) Tj ET
+BT /F2 8.5 Tf 0.055 0.478 0.243 rg 527.73 392.89 Td (£10.75) Tj ET
 0.925 0.902 0.839 RG 0.6 w 36.00 388.39 m 559.28 388.39 l S
 0.843 0.149 0.118 rg 36.00 358.89 523.28 20.00 re f
 1.000 0.776 0.161 rg 36.00 358.89 5.00 20.00 re f
@@ -981,15 +984,15 @@ xref
 0000000445 00000 n 
 0000000554 00000 n 
 0000000716 00000 n 
-0000015220 00000 n 
-0000015383 00000 n 
-0000027620 00000 n 
-0000027784 00000 n 
-0000050342 00000 n 
-0000050506 00000 n 
-0000063590 00000 n 
+0000015240 00000 n 
+0000015403 00000 n 
+0000027743 00000 n 
+0000027907 00000 n 
+0000050514 00000 n 
+0000050678 00000 n 
+0000063755 00000 n 
 trailer
 << /Size 16 /Root 1 0 R /Info 15 0 R >>
 startxref
-63677
+63842
 %%EOF
